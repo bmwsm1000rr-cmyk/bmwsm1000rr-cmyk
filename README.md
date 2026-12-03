@@ -19,4 +19,4 @@ I build learning artifacts that are easy to review and reproduce: documented sec
 ## Next steps
 
 - Extend the S3 lab with least-privilege IAM and audit logging.
-- Add another user role and browser to the QA smoke suite.
+- On the next QA run, record browser and OS versions, then expand the smoke suite to another user role and a second browser.
