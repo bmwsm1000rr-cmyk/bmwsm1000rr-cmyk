@@ -1,4 +1,4 @@
-![Minimal charcoal banner: Cybersecurity × QA, building toward cloud security engineering](assets/profile-header.svg)
+![Warm field-notes banner for cybersecurity and QA, with a learn-test-document practice loop](assets/profile-header.svg)
 
 ## About me
 
