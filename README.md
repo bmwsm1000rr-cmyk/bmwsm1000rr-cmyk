@@ -2,7 +2,7 @@
 
 ## About me
 
-I’m a cybersecurity and QA student building a documented learning portfolio. Current work includes C++ coursework and an AI-assisted CloudFormation lab for private S3 storage. My long-term goal is cloud security engineering.
+I’m a cybersecurity and QA student building a documented learning portfolio. Current work includes C++ coursework, an AI-assisted CloudFormation lab for private S3 storage, and manual QA practice on a public sample application. My long-term goal is cloud security engineering.
 
 ## Current focus
 
@@ -17,10 +17,13 @@ I’m a cybersecurity and QA student building a documented learning portfolio. C
 **[AWS S3 security lab](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab)**  
 An AI-assisted CloudFormation starter for a private S3 bucket, with a threat model and read-only security checks.
 
+**[SauceDemo manual QA practice](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa)**  
+A learning exercise with six reproducible cases and a recorded run against the public Sauce Labs sample app.
+
 **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)**  
 Small exercises in C++ fundamentals, including functions, standard-library features, exceptions, and comb sort.
 
 ## Next steps
 
 - **Cloud security:** Extend the S3 lab with least-privilege IAM and audit logging.
-- **QA testing:** Add a documented exploratory-testing exercise with reproducible findings.
+- **QA testing:** Expand the smoke suite with another user role and a second browser.
