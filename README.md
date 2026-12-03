@@ -1,4 +1,4 @@
-![B1gg1_m0t profile banner with subtle topographic lines](assets/profile-header.svg)
+![B1gg1_m0t, a cybersecurity and QA student building toward cloud security, on a dark topographic banner](assets/profile-header.svg)
 
 ## About me
 
