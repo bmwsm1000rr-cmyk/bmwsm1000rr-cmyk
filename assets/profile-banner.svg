@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">B1gg1_m0t — cybersecurity, QA, and cloud security</title>
+  <desc id="desc">A restrained editorial banner with a simple learning path from cybersecurity to quality assurance to cloud security.</desc>
+  <rect width="1000" height="250" fill="#F4F1E9"/>
+  <rect x="0" y="0" width="8" height="250" fill="#56756B"/>
+  <path d="M56 34H944M56 195H944" stroke="#C9C4B8" stroke-width="1"/>
+  <text x="58" y="61" fill="#56756B" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="2">FIELD NOTES / SECURITY &amp; QUALITY</text>
+  <text x="56" y="121" fill="#202A31" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700">B1gg1_m0t</text>
+  <text x="58" y="153" fill="#46525A" font-family="Arial, Helvetica, sans-serif" font-size="16">Cybersecurity student · QA tester · aspiring Cloud Security Engineer</text>
+  <text x="58" y="222" fill="#65716F" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1.4">STUDY  /  TEST  /  DOCUMENT</text>
+  <path d="M690 48V178" stroke="#C9C4B8" stroke-width="1"/>
+  <text x="724" y="61" fill="#65716F" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="1.6">LEARNING PATH</text>
+  <path d="M735 87V168" stroke="#9DAA9F" stroke-width="1"/>
+  <circle cx="735" cy="93" r="4" fill="#56756B"/>
+  <circle cx="735" cy="133" r="4" fill="#9A7652"/>
+  <circle cx="735" cy="173" r="4" fill="#56756B"/>
+  <text x="752" y="97" fill="#202A31" font-family="Arial, Helvetica, sans-serif" font-size="14">01  Cybersecurity</text>
+  <text x="752" y="137" fill="#202A31" font-family="Arial, Helvetica, sans-serif" font-size="14">02  Quality assurance</text>
+  <text x="752" y="177" fill="#202A31" font-family="Arial, Helvetica, sans-serif" font-size="14">03  Cloud security</text>
+  <text x="944" y="222" text-anchor="end" fill="#8A8D86" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="1">LEARN IN PUBLIC</text>
+</svg>
