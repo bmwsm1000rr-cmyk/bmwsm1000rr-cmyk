@@ -2,7 +2,7 @@
 
 ## About me
 
-I study cybersecurity at university, participate in CTFs, and practice manual QA. I'm working toward cloud security engineering while studying Linux hardening, mathematical models for cybersecurity, and cryptography through an experimental cipher project. My project notes show what I tested and what remains unverified.
+I'm a cybersecurity student who participates in CTFs and practices manual QA. I'm studying Linux hardening and mathematical models for cybersecurity while developing my own experimental cipher as a cryptography study project. My goal is to grow into a cloud security engineer.
 
 ## Skills & environments
 
