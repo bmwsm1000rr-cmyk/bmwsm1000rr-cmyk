@@ -1,7 +1,5 @@
 ![Cybersecurity, QA, and cloud security banner](assets/profile-banner.svg)
 
-**Cybersecurity student · QA tester · aspiring Cloud Security Engineer**
-
 I’m strengthening my foundations in cybersecurity and software quality through hands-on practice and clear documentation. My long-term goal is cloud security engineering.
 
 ## Current learning path
