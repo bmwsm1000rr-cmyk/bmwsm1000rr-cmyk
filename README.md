@@ -8,7 +8,7 @@ I'm a cybersecurity and QA student building toward cloud security engineering. I
 
 - **[AWS S3 security lab](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab)** — a CloudFormation study lab with the [template](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/template.yaml), [architecture diagram](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/architecture.svg), [threat model](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/THREAT_MODEL.md), and [validation instructions](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab#validate-the-template-before-deploying). It has not been deployed.
 - **[SauceDemo manual QA practice](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa)** — six reproducible cases and one recorded run against the public sample app; all six checks passed in that run. See the [test cases](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-cases.md), [run notes](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-run.md), and [finding template](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/.github/ISSUE_TEMPLATE/saucedemo-finding.md).
-- **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)** — five standalone exercises covering functions, standard-library features, exceptions, and comb sort.
+- **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)** — five standalone exercises in functions, strings, enums, exceptions, and standard-library features, including [full-line text input](https://github.com/bmwsm1000rr-cmyk/practicum/blob/main/print.cpp) and [comb sort](https://github.com/bmwsm1000rr-cmyk/practicum/blob/main/lab5_comb_sort.cpp).
 
 ## Learning now
 
