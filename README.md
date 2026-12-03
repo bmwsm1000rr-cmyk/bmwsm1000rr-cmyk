@@ -1,20 +1,22 @@
+![Minimal charcoal banner: Cybersecurity × QA, building toward cloud security engineering](assets/profile-header.svg)
+
 ## About me
 
-I make small projects while I learn, then write down what I checked and what I haven't verified or deployed.
+I'm a cybersecurity and QA student building toward cloud security engineering. I learn by making small labs, running manual tests, and documenting evidence, scope, and what still needs validation.
 
 ## Selected work
 
-- **[AWS S3 security lab](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab):** an AI-assisted CloudFormation learning lab for private S3 storage using account-regional bucket naming, with an [architecture diagram](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/architecture.svg) and [threat model](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/THREAT_MODEL.md). Includes pre-deployment checks; it has not been deployed.
-- **[SauceDemo manual QA practice](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa):** six reproducible cases and one recorded run against the public sample app. All six checks passed in that run; no unexpected behavior was observed. See the [test cases](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-cases.md), [test run](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-run.md), and [finding report template](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/.github/ISSUE_TEMPLATE/saucedemo-finding.md).
-- **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum):** small exercises in functions, standard-library features, exceptions, and comb sort.
+- **[AWS S3 security lab](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab)** — a CloudFormation study lab with an [architecture diagram](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/architecture.svg), [threat model](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/THREAT_MODEL.md), and pre-deployment checks. It has not been deployed.
+- **[SauceDemo manual QA practice](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa)** — six reproducible cases and one recorded run against the public sample app; all six checks passed in that run. See the [test cases](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-cases.md), [run notes](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-run.md), and [finding template](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/.github/ISSUE_TEMPLATE/saucedemo-finding.md).
+- **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)** — five standalone exercises covering functions, standard-library features, exceptions, and comb sort.
 
-## Current learning
+## Learning now
 
-- Cybersecurity fundamentals, operating systems, networks, and defensive practices
+- Cybersecurity fundamentals, operating systems, networking, and defensive practices
 - Test design, exploratory testing, and reproducible findings
 - Cloud security fundamentals: IAM, network boundaries, logging, and monitoring
 
 ## Next steps
 
 - Extend the S3 lab with least-privilege IAM and audit logging.
-- On the next QA run, record browser and OS versions, then expand the smoke suite to another user role and a second browser.
+- Record browser and OS versions on the next QA run, then expand the smoke suite to another user role and browser.
