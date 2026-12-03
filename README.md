@@ -20,8 +20,9 @@ I'm a university student studying cybersecurity, building manual QA experience, 
 
 ## Learning now
 
-- Cybersecurity fundamentals, operating systems, networking, and defensive practices
-- Test design, exploratory testing, and reproducible findings
+- CTF challenge practice and Linux hardening
+- Mathematical models for cybersecurity
+- Cryptography: designing an experimental cipher as a study project, not for protecting real data
 - Cloud security fundamentals: IAM, network boundaries, logging, and monitoring
 
 ## Next steps
