@@ -14,9 +14,12 @@ I’m a cybersecurity and QA student documenting what I study and practice. My l
 
 ## Selected work
 
+**[AWS S3 security lab](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab)**  
+A CloudFormation learning lab for a private S3 bucket, with a threat model and read-only checks for its security controls.
+
 **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)**  
-Small exercises in C++ fundamentals, including functions, standard-library features, exception handling, and a comb sort implementation.
+Small exercises in C++ fundamentals, including functions, standard-library features, exceptions, and comb sort.
 
 ## Next project
 
-A small cloud security lab exploring least-privilege access, network boundaries, and audit logging, with setup and test results documented.
+Extend the lab with least-privilege IAM and audit logging.
