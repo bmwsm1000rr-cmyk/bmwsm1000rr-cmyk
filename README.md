@@ -1,6 +1,4 @@
-# B1gg1_m0t
-
-**Cybersecurity & QA student | Aspiring Cloud Security Engineer**
+## About me
 
 I build learning artifacts that are easy to review and reproduce: documented security labs, manual test cases, and clear notes about scope and limitations.
 
