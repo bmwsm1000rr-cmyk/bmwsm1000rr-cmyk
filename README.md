@@ -1,22 +1,20 @@
-![Cybersecurity, QA, and cloud security banner](assets/profile-banner.svg)
+![Minimal profile banner for B1gg1_m0t](assets/profile-banner.svg)
 
-I’m strengthening my foundations in cybersecurity and software quality through hands-on practice and clear documentation. My long-term goal is cloud security engineering.
+I’m a cybersecurity and QA student documenting what I study and practice. My long-term goal is cloud security engineering.
 
-## Current learning path
+## Current focus
 
-| Area | Focus |
+| Area | What I’m learning |
 | --- | --- |
-| Cybersecurity | Security fundamentals, systems, networks, and defensive thinking |
-| QA testing | Test design, exploratory testing, and clear, reproducible bug reports |
+| Cybersecurity | Security fundamentals, operating systems, networks, and defensive practices |
+| QA testing | Test design, exploratory testing, and reproducible bug reports |
 | Cloud security | IAM, network boundaries, logging, and monitoring |
 
-## Hands-on practice
+## Selected work
 
 **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)**  
-Small exercises in C++ fundamentals, including functions, standard-library features, exceptions, and a comb sort implementation.
+Small exercises in C++ fundamentals, including functions, standard-library features, exception handling, and a comb sort implementation.
 
-## How I learn
+## Next project
 
-> Study the fundamentals. Test assumptions. Document what I learn. Repeat.
-
-**Next step:** build and document a small cloud security lab focused on least-privilege access, network boundaries, and audit logging.
+A small cloud security lab exploring least-privilege access, network boundaries, and audit logging, with setup and test results documented.
