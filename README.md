@@ -2,7 +2,7 @@
 
 ## About me
 
-I’m a cybersecurity and QA student documenting what I study and practice. My long-term goal is cloud security engineering.
+I’m a cybersecurity and QA student building a documented learning portfolio. Current work includes C++ coursework and an AI-assisted CloudFormation lab for private S3 storage. My long-term goal is cloud security engineering.
 
 ## Current focus
 
@@ -20,6 +20,7 @@ An AI-assisted CloudFormation starter for a private S3 bucket, with a threat mod
 **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)**  
 Small exercises in C++ fundamentals, including functions, standard-library features, exceptions, and comb sort.
 
-## Next project
+## Next steps
 
-Extend the lab with least-privilege IAM and audit logging.
+- **Cloud security:** Extend the S3 lab with least-privilege IAM and audit logging.
+- **QA testing:** Add a documented exploratory-testing exercise with reproducible findings.
