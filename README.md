@@ -24,8 +24,3 @@ I'm a university student studying cybersecurity, a CTF participant, and a manual
 - Mathematical models for cybersecurity
 - Cryptography: designing an experimental cipher as a study project, not for protecting real data
 - Cloud security fundamentals: IAM, network boundaries, logging, and monitoring
-
-## Next steps
-
-- Extend the S3 lab with least-privilege IAM and audit logging.
-- Record browser and OS versions on the next QA run, then expand the smoke suite to another user role and browser.
