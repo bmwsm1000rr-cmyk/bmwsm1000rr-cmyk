@@ -2,7 +2,7 @@
 
 ## About me
 
-I'm a cybersecurity and QA student building toward cloud security engineering. I learn by making small labs, running manual tests, and documenting evidence, scope, and what still needs validation.
+I'm a cybersecurity and QA student building toward cloud security engineering. I turn what I'm learning into small labs and manual test runs, documenting evidence, scope, and what still needs validation.
 
 ## Selected work
 
