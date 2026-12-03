@@ -7,7 +7,7 @@ I’m a cybersecurity and QA student building a documented learning portfolio. C
 ## Selected work
 
 **[AWS S3 security lab](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab)**  
-An AI-assisted CloudFormation starter for a private S3 bucket, with a threat model, pre-deployment validation guidance, and read-only checks for a sandbox deployment.
+An AI-assisted CloudFormation starter for a private S3 bucket, with a threat model mapping settings to AWS Security Hub references, pre-deployment validation guidance, and read-only checks for a sandbox deployment.
 
 **[SauceDemo manual QA practice](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa)**  
 A learning exercise with six reproducible cases and a recorded run against the public Sauce Labs sample app.
