@@ -1,16 +1,16 @@
-![B1gg1_m0t, a cybersecurity and QA student building toward cloud security, on a dark topographic banner](assets/profile-header.svg)
+![B1gg1_m0t, a cybersecurity and QA student building toward cloud security](assets/profile-header.svg)
 
 ## About me
 
-I’m a cybersecurity and QA student building a documented learning portfolio. Current work includes C++ coursework, an AI-assisted CloudFormation lab for private S3 storage, and manual QA practice on a public sample application. My long-term goal is cloud security engineering.
+I’m a cybersecurity and QA student building toward cloud security engineering. I learn by turning study topics into documented labs, repeatable test cases, and clear notes about scope and limitations.
 
 ## Selected work
 
 **[AWS S3 security lab](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab)**  
-An AI-assisted CloudFormation starter for a private S3 bucket, with a threat model mapping settings to AWS Security Hub references, pre-deployment validation guidance, and read-only checks for a sandbox deployment.
+An AI-assisted CloudFormation starter for private S3 storage, with a [threat model](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/THREAT_MODEL.md) and pre-deployment validation guidance. The lab has not been deployed.
 
 **[SauceDemo manual QA practice](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa)**  
-A learning exercise with six reproducible cases and a recorded run against the public Sauce Labs sample app.
+Six reproducible cases and one recorded manual run against the public Sauce Labs sample app: [test cases](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-cases.md) · [test run](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-run.md).
 
 **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)**  
 Small exercises in C++ fundamentals, including functions, standard-library features, exceptions, and comb sort.
