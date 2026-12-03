@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
   <title id="title">B1gg1_m0t profile banner</title>
-  <desc id="desc">A dark charcoal profile banner with a clear typographic name, a short description, and subtle topographic contours.</desc>
+  <desc id="desc">A dark charcoal profile banner with a typographic name and subtle topographic contour lines.</desc>
   <rect width="1000" height="250" fill="#171D1E"/>
   <rect x="0" y="0" width="8" height="250" fill="#86A99A"/>
   <g fill="none" stroke="#789087" stroke-width="1" stroke-opacity=".35">
@@ -15,6 +15,6 @@
   </g>
   <path d="M64 53h38" stroke="#B38C61" stroke-width="3"/>
   <text x="64" y="137" fill="#F2F0E9" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700">B1gg1_m0t</text>
-  <text x="66" y="175" fill="#C5D0CA" font-family="Arial, Helvetica, sans-serif" font-size="16">Hands-on practice · clear documentation</text>
+  <text x="66" y="175" fill="#C5D0CA" font-family="Arial, Helvetica, sans-serif" font-size="16">Cybersecurity &amp; QA student · building toward cloud security</text>
   <path d="M64 211H535" stroke="#45534F" stroke-width="1"/>
 </svg>
