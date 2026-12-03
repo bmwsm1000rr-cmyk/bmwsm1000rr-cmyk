@@ -1,4 +1,4 @@
-![Warm field-notes banner for cybersecurity and QA, with a learn-test-document practice loop](assets/profile-header.svg)
+![Warm field-notes banner for cybersecurity and QA, with a learn-test-document practice loop](assets/profile-field-notes.svg)
 
 ## About me
 
