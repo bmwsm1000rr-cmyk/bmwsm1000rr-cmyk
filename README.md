@@ -7,7 +7,7 @@ I’m a cybersecurity and QA student building toward cloud security engineering.
 ## Selected work
 
 **[AWS S3 security lab](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab)**  
-An AI-assisted CloudFormation starter for private S3 storage, with a [threat model](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/THREAT_MODEL.md) and pre-deployment validation guidance. The lab has not been deployed.
+An AI-assisted CloudFormation starter for private S3 storage, documented with an [architecture diagram](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/architecture.svg) and [threat model](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab/blob/main/THREAT_MODEL.md). The README includes pre-deployment checks; the lab is not deployed.
 
 **[SauceDemo manual QA practice](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa)**  
 Six reproducible cases and one recorded manual run against the public Sauce Labs sample app: [test cases](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-cases.md) · [test run](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-run.md).
