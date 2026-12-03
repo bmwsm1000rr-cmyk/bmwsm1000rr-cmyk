@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">B1gg1_m0t profile banner</title>
+  <desc id="desc">A dark charcoal profile banner with a clear typographic name, a short description, and subtle topographic contours.</desc>
+  <rect width="1000" height="250" fill="#171D1E"/>
+  <rect x="0" y="0" width="8" height="250" fill="#86A99A"/>
+  <g fill="none" stroke="#789087" stroke-width="1" stroke-opacity=".35">
+    <path d="M628 18C673-9 744-7 786 16c38 21 41 59 12 83-23 19-64 25-79 51-15 26 3 55 38 76"/>
+    <path d="M672 10c41-21 98-18 132 3 31 19 32 48 8 67-22 18-56 22-69 45-12 22 5 48 35 67"/>
+    <path d="M714 4c34-16 76-13 101 4 22 15 23 37 4 52-18 14-45 19-55 38-9 18 6 39 29 55"/>
+    <path d="M754 2c23-10 51-6 68 7 14 12 14 27 1 38-13 11-32 15-38 29-6 14 6 29 22 41"/>
+    <path d="M807 16c42-22 96-18 132 4 32 20 34 49 9 69-22 18-57 23-68 46-11 23 5 49 34 66"/>
+    <path d="M849 8c34-15 76-11 101 7 23 16 24 38 6 53-18 15-46 19-55 39-9 19 5 39 27 54"/>
+    <path d="M889 3c24-9 52-4 68 10 14 12 14 28 1 39-13 12-32 16-37 30-5 13 6 28 20 39"/>
+    <path d="M934 16c35-21 81-18 111 4 27 20 27 48 5 67-19 17-49 22-58 43-9 20 4 43 27 60"/>
+  </g>
+  <path d="M64 53h38" stroke="#B38C61" stroke-width="3"/>
+  <text x="64" y="137" fill="#F2F0E9" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700">B1gg1_m0t</text>
+  <text x="66" y="175" fill="#C5D0CA" font-family="Arial, Helvetica, sans-serif" font-size="16">Hands-on practice · clear documentation</text>
+  <path d="M64 211H535" stroke="#45534F" stroke-width="1"/>
+</svg>
