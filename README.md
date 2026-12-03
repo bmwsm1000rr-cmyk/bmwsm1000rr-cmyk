@@ -1,4 +1,4 @@
-![Cybersecurity, QA, and cloud security banner](assets/header.svg)
+![Cybersecurity, QA, and cloud security banner](assets/profile-banner.svg)
 
 # B1gg1_m0t
 
