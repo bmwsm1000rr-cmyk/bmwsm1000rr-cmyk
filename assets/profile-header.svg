@@ -1,20 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Cybersecurity and QA profile banner</title>
-  <desc id="desc">A restrained charcoal banner with topographic linework and the text: Cybersecurity and QA, building toward cloud security engineering.</desc>
-  <rect width="1200" height="300" fill="#171c1b"/>
-  <g fill="none" stroke="#a9b8af" stroke-width="1.25" opacity=".16">
-    <path d="M718 340c-40-58-43-103 6-151 47-46 117-60 131-118 12-51-36-85-89-101"/>
-    <path d="M759 340c-38-50-37-91 8-134 44-42 106-54 123-108 14-45-24-77-68-99"/>
-    <path d="M800 340c-35-43-33-78 10-116 41-36 93-48 114-96 15-38-12-68-47-94"/>
-    <path d="M841 340c-31-36-28-67 12-98 39-30 82-41 105-83 16-31-2-58-28-85"/>
-    <path d="M882 340c-28-28-22-55 14-79 35-23 69-33 95-69 17-24 8-48-10-73"/>
-    <path d="M923 340c-23-21-17-44 15-60 30-16 57-25 85-54 17-18 17-38 7-60"/>
-    <path d="M964 340c-20-15-12-32 15-41 25-8 45-16 73-39 17-14 25-28 25-43"/>
-    <path d="M1005 340c-15-9-8-20 15-22 20-2 34-8 60-23 17-10 30-18 39-26"/>
-  </g>
-  <path d="M64 74v152" stroke="#8bd3b2" stroke-width="3"/>
-  <text x="92" y="91" fill="#a9b8af" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.6">CURRENT PATH</text>
-  <text x="92" y="154" fill="#edf2ee" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="600" letter-spacing="-1">Cybersecurity × QA</text>
-  <text x="94" y="195" fill="#c1ccc5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20">Building toward cloud security engineering</text>
-  <text x="94" y="231" fill="#8bd3b2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="1.2">LABS  /  TEST RUNS  /  CLEAR DOCUMENTATION</text>
+  <title id="title">Field notes: Cybersecurity and QA</title>
+  <desc id="desc">A warm paper-toned editorial banner for a cybersecurity and QA student building toward cloud security engineering, with a simple learn, test, document practice loop.</desc>
+  <rect width="1200" height="300" fill="#f3f0e7"/>
+  <path d="M48 38H1152V262H48Z" fill="none" stroke="#d7d2c7" stroke-width="1"/>
+  <path d="M64 60V240" stroke="#c46242" stroke-width="4"/>
+  <text x="88" y="76" fill="#66747a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2">FIELD NOTES  /  CYBERSECURITY + QA</text>
+  <text x="86" y="146" fill="#202c33" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="-1">Cybersecurity × QA</text>
+  <text x="89" y="185" fill="#43545b" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22">Building toward cloud security engineering</text>
+  <path d="M88 210H744" stroke="#d7d2c7" stroke-width="1"/>
+  <text x="89" y="239" fill="#53636a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.5">STUDY   /   TEST   /   DOCUMENT</text>
+  <path d="M790 60V240" stroke="#d7d2c7" stroke-width="1"/>
+  <text x="830" y="76" fill="#66747a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.7">PRACTICE LOOP</text>
+  <path d="M850 112V224" stroke="#aab7b2" stroke-width="2"/>
+  <circle cx="850" cy="122" r="7" fill="#c46242"/>
+  <circle cx="850" cy="176" r="7" fill="#f3f0e7" stroke="#60767a" stroke-width="2"/>
+  <circle cx="850" cy="230" r="7" fill="#f3f0e7" stroke="#60767a" stroke-width="2"/>
+  <text x="873" y="127" fill="#26353b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="1">LEARN</text>
+  <text x="873" y="181" fill="#26353b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="1">TEST</text>
+  <text x="873" y="235" fill="#26353b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="1">DOCUMENT</text>
+  <text x="1108" y="242" fill="#c46242" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600" text-anchor="end" letter-spacing="1">IN PROGRESS</text>
 </svg>
