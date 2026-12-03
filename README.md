@@ -2,7 +2,13 @@
 
 ## About me
 
-I'm a cybersecurity and QA student building toward cloud security engineering. I turn what I'm learning into small labs and manual test runs, documenting evidence, scope, and what still needs validation.
+I'm an 18-year-old cybersecurity student at university, building QA experience and working toward cloud security engineering. I turn what I'm learning into small labs and manual test runs, documenting evidence, scope, and what still needs validation.
+
+## Skills & environments
+
+- **Strongest:** HTML and CSS
+- **Programming foundations:** C++, Python, C#, PHP
+- **Linux practice:** Command-line work and system setup with Kali Linux, Linux Mint, Arch Linux, Ubuntu, and Debian
 
 ## Selected work
 
