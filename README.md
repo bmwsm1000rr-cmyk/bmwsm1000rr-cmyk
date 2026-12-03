@@ -10,7 +10,7 @@ I'm a cybersecurity student at university, building QA experience and working to
 - **Programming foundations:** C++, Python, C#, PHP
 - **Linux practice:** Command-line work and system setup with Kali Linux, Linux Mint, Arch Linux, Ubuntu, and Debian
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=flat&logo=css3&logoColor=white) ![C%2B%2B](https://img.shields.io/badge/C%2B%2B-00599C.svg?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=python&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-239120.svg?style=flat&logo=csharp&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4.svg?style=flat&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=flat&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C.svg?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120.svg?style=flat&logo=csharp&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4.svg?style=flat&logo=php&logoColor=white)
 
 ## Selected work
 
