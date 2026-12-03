@@ -1,4 +1,4 @@
-![Warm field-notes banner for cybersecurity and QA, with a learn-test-document practice loop](assets/profile-field-notes.svg)
+![Minimal typographic banner for a cybersecurity student focused on CTFs, manual QA, Linux hardening and cloud security](assets/profile-banner.svg)
 
 ## About me
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Cybersecurity student</title>
+  <desc id="desc">Minimal typographic banner listing CTF participation, manual QA, Linux hardening, cybersecurity models, an experimental cipher study, and a goal of cloud security engineering.</desc>
+  <rect width="1200" height="300" fill="#f3f6f5"/>
+  <path d="M56 48V252" stroke="#286b68" stroke-width="4"/>
+  <text x="84" y="86" fill="#56716f" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="2">CYBERSECURITY STUDENT</text>
+  <text x="82" y="155" fill="#202c2b" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-1">CTF · Manual QA · Linux hardening</text>
+  <text x="85" y="195" fill="#435452" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21">Security models · Experimental cipher study</text>
+  <path d="M84 218H1116" stroke="#d4ddda" stroke-width="1"/>
+  <text x="85" y="245" fill="#56716f" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="600" letter-spacing=".5">WORKING TOWARD CLOUD SECURITY ENGINEERING</text>
+</svg>
