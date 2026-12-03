@@ -10,6 +10,10 @@ I'm a cybersecurity and QA student building toward cloud security engineering. I
 - **[SauceDemo manual QA practice](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa)** — six reproducible cases and one recorded run against the public sample app; all six checks passed in that run. See the [test cases](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-cases.md), [run notes](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/test-run.md), and [finding template](https://github.com/bmwsm1000rr-cmyk/saucedemo-manual-qa/blob/main/.github/ISSUE_TEMPLATE/saucedemo-finding.md).
 - **[C++ coursework](https://github.com/bmwsm1000rr-cmyk/practicum)** — five standalone exercises, including [full-line input](https://github.com/bmwsm1000rr-cmyk/practicum/blob/main/print.cpp), [enum and struct practice](https://github.com/bmwsm1000rr-cmyk/practicum/blob/main/enum.cpp), and [comb sort](https://github.com/bmwsm1000rr-cmyk/practicum/blob/main/lab5_comb_sort.cpp).
 
+## Project tools
+
+[![C++ coursework](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)](https://github.com/bmwsm1000rr-cmyk/practicum) [![AWS S3 study lab](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)](https://github.com/bmwsm1000rr-cmyk/aws-s3-security-lab)
+
 ## Learning now
 
 - Cybersecurity fundamentals, operating systems, networking, and defensive practices
