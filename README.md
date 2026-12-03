@@ -1,6 +1,6 @@
 ## About me
 
-I build learning artifacts that are easy to review and reproduce: documented security labs, manual test cases, and clear notes about scope and limitations.
+I make small projects while I learn, then write down what I checked and what I haven't verified or deployed.
 
 ## Selected work
 
