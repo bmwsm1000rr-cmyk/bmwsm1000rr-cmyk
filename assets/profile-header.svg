@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Cybersecurity and QA profile banner</title>
+  <desc id="desc">A restrained charcoal banner with topographic linework and the text: Cybersecurity and QA, building toward cloud security engineering.</desc>
+  <rect width="1200" height="300" fill="#171c1b"/>
+  <g fill="none" stroke="#a9b8af" stroke-width="1.25" opacity=".16">
+    <path d="M718 340c-40-58-43-103 6-151 47-46 117-60 131-118 12-51-36-85-89-101"/>
+    <path d="M759 340c-38-50-37-91 8-134 44-42 106-54 123-108 14-45-24-77-68-99"/>
+    <path d="M800 340c-35-43-33-78 10-116 41-36 93-48 114-96 15-38-12-68-47-94"/>
+    <path d="M841 340c-31-36-28-67 12-98 39-30 82-41 105-83 16-31-2-58-28-85"/>
+    <path d="M882 340c-28-28-22-55 14-79 35-23 69-33 95-69 17-24 8-48-10-73"/>
+    <path d="M923 340c-23-21-17-44 15-60 30-16 57-25 85-54 17-18 17-38 7-60"/>
+    <path d="M964 340c-20-15-12-32 15-41 25-8 45-16 73-39 17-14 25-28 25-43"/>
+    <path d="M1005 340c-15-9-8-20 15-22 20-2 34-8 60-23 17-10 30-18 39-26"/>
+  </g>
+  <path d="M64 74v152" stroke="#8bd3b2" stroke-width="3"/>
+  <text x="92" y="91" fill="#a9b8af" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.6">CURRENT PATH</text>
+  <text x="92" y="154" fill="#edf2ee" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="600" letter-spacing="-1">Cybersecurity × QA</text>
+  <text x="94" y="195" fill="#c1ccc5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20">Building toward cloud security engineering</text>
+  <text x="94" y="231" fill="#8bd3b2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="1.2">LABS  /  TEST RUNS  /  CLEAR DOCUMENTATION</text>
+</svg>
