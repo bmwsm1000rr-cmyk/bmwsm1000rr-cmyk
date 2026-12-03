@@ -1,4 +1,6 @@
-![B1gg1_m0t profile banner](assets/profile-banner-minimal.svg)
+![B1gg1_m0t profile banner with subtle topographic lines](assets/profile-header.svg)
+
+## About me
 
 I’m a cybersecurity and QA student documenting what I study and practice. My long-term goal is cloud security engineering.
 
