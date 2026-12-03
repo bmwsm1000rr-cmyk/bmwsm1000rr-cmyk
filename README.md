@@ -2,7 +2,7 @@
 
 ## About me
 
-I'm a cybersecurity student at university, building QA experience and working toward cloud security engineering. I turn what I'm learning into small labs and manual test runs, documenting evidence, scope, and what still needs validation.
+I'm a university student studying cybersecurity, building manual QA experience, and working toward a career in cloud security engineering. I document lab work and manual test runs, including scope, evidence, and what still needs checking.
 
 ## Skills & environments
 
